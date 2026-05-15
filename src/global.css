@@ -1,0 +1,21 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #333;
+}
+
+label, input {
+    font-family: Product Sans, sans-serif !important;
+}
+
+.ant-form-item-explain-error {
+    font-family: Product Sans, sans-serif !important;
+}
+@media (max-width:540px) {
+    .ant-card-extra {
+        display: none;
+    }
+}
